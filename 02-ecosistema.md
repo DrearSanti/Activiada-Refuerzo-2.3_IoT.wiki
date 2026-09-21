@@ -17,7 +17,7 @@
 
 *Figura 1. Topología Zona A — Cajicá/Chía (Cuenca Urbana)*
 
-<img src="src="https://github.com/user-attachments/assets/023499e9-2456-46b5-8bec-425615534e51" width="700" alt="Topología Zona B - Cogua/Zipaquirá"/>
+<img src="https://github.com/user-attachments/assets/023499e9-2456-46b5-8bec-425615534e51" width="700" alt="Topología Zona B - Cogua/Zipaquirá"/>
 
 *Figura 2. Topología Zona B - Cogua/Zipaquirá (Zona Rural)*
 
