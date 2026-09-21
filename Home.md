@@ -21,16 +21,16 @@ La validación se realizó en Cisco Packet Tracer 8.2.2.
 
 ## Contenido
 
-1. [Contexto y planteamiento](0.1-contexto)
-2. [Diseño del ecosistema IoT](0.2-ecosistema)
-3. [Tecnologías y protocolos](0.3-tecnologias)
-4. [Arquitectura MQTT](0.4-mqtt)
-5. [Direccionamiento y enrutamiento](0.5-direccionamiento)
-6. [Validación en Packet Tracer](0.6-validacion)
-7. [Hallazgos sobre la implementación de referencia](0.7-hallazgos)
-8. [Dificultades encontradas y soluciones](0.8-dificultades)
-9. [Conclusiones y trabajo futuro](0.9-conclusiones)
-10. [Referencias y declaración de uso de IA](1.0-referencias)
+1. [Contexto y planteamiento](0.1-Contexto)
+2. [Diseño del ecosistema IoT](0.2-Ecosistema)
+3. [Tecnologías y protocolos](0.3-TecnologÍas)
+4. [Arquitectura MQTT](0.4-MQTT)
+5. [Direccionamiento y enrutamiento](0.5-Direccionamiento)
+6. [Validación en Packet Tracer](0.6-Validación)
+7. [Hallazgos sobre la implementación de referencia](0.7-Hallazgos)
+8. [Dificultades encontradas y soluciones](0.8-Dificultades)
+9. [Conclusiones y trabajo futuro](0.9-Conclusiones)
+10. [Referencias y declaración de uso de IA](1.0-Referencias)
 
 ## Entregables
 
