@@ -42,8 +42,6 @@ Interconexión y plataforma:
 | PLAT-BROKER | Fa0 | 203.0.113.10 |
 | DASH-01 | Fa0 | 203.0.113.20 |
 
-[VERIFICAR: confirmar cada asignación de interfaz contra el archivo .pkt final. Durante el montaje algunas conexiones cambiaron de puerto respecto al plan inicial.]
-
 Los conmutadores y puntos de acceso no reciben dirección IP, ya que operan en capa 2 y no participan en el reenvío de paquetes.
 
 ## 5.3 Criterio de dimensionamiento
@@ -74,7 +72,13 @@ ip nat inside source list 1 interface GigabitEthernet0/1 overload
 
 En consecuencia, el enrutador del proveedor no dispone de ruta hacia las redes de campo. Estas quedan ocultas y son inalcanzables desde el exterior.
 
-[IMAGEN 5.1: salida de show ip nat translations mostrando la sesión MQTT activa sobre el puerto 1883.]
+<img src="https://github.com/user-attachments/assets/ba89220c-80d2-4f17-a043-4844f4200e41" width="700" alt="NAT R Cajica MQTT Activo "/>
+
+*Figura 6. NAT Translation R-CAJICA con MQTT Activo*
+
+<img src="https://github.com/user-attachments/assets/9816fafa-e6c8-4066-8301-9a1e96574062" width="700" alt="NAT R COGUA MQTT Activo"/>
+
+*Figura 7. NAT Translation R-COGUA con MQTT Activo*
 
 La tabla de traducciones evidencia que la sesión establecida entre el gateway y el broker es persistente y de protocolo TCP, y que la entrada correspondiente solo puede originarse desde el interior de la red. No existe forma de crearla desde internet, lo que confirma la imposibilidad de alcanzar al gateway de forma entrante y sustenta la elección de protocolo expuesta en la sección 3.4.1.
 
