@@ -63,3 +63,27 @@ El enlace de Zona B emplea el espacio compartido definido en el RFC 6598. Esta e
 Ambos sitios de campo aplican traducción de direcciones con sobrecarga de puertos en su enrutador de borde. La lista de control de acceso se define por subred completa y no por equipo individual, de modo que la incorporación de nuevos nodos no requiere modificar la configuración de traducción.
 
 Configuración aplicada en el enrutador de sitio:
+
+interface GigabitEthernet0/0
+ip nat inside
+interface GigabitEthernet0/1
+ip nat outside
+access-list 1 permit 192.168.10.0 0.0.0.255
+ip nat inside source list 1 interface GigabitEthernet0/1 overload
+
+
+En consecuencia, el enrutador del proveedor no dispone de ruta hacia las redes de campo. Estas quedan ocultas y son inalcanzables desde el exterior.
+
+[IMAGEN 5.1: salida de show ip nat translations mostrando la sesión MQTT activa sobre el puerto 1883.]
+
+La tabla de traducciones evidencia que la sesión establecida entre el gateway y el broker es persistente y de protocolo TCP, y que la entrada correspondiente solo puede originarse desde el interior de la red. No existe forma de crearla desde internet, lo que confirma la imposibilidad de alcanzar al gateway de forma entrante y sustenta la elección de protocolo expuesta en la sección 3.4.1.
+
+## 5.6 Enrutamiento
+
+Cada enrutador de sitio dispone de una ruta por defecto hacia su proveedor. El enrutador del proveedor no requiere rutas de retorno hacia las redes de campo, ya que estas se ocultan tras la traducción de direcciones.
+
+| Enrutador | Ruta | Siguiente salto |
+|---|---|---|
+| R-CAJICA | 0.0.0.0/0 | 198.51.100.2 |
+| R-COGUA | 0.0.0.0/0 | 100.64.0.1 |
+| R-ISP | Solo redes conectadas | - |
