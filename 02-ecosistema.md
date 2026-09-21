@@ -13,7 +13,15 @@
 
 [IMAGEN 2.1: diagrama del ecosistema IoT. Es la figura principal de la wiki. Puede ser la captura de la topologia de Packet Tracer con los tres recuadros de zona rotulados, o un diagrama redibujado.]
 
-<img src="https://github.com/user-attachments/assets/9117f3da-58f9-4570-8e5b-2c95eb37d5e9" width="700" alt="Topología de red Zona A"/>
+<img src="https://github.com/user-attachments/assets/9117f3da-58f9-4570-8e5b-2c95eb37d5e9" width="700" alt="Topología Zona A — Cajicá/Chía"/>
+
+*Figura 1. Topología Zona A — Cajicá/Chía (Cuenca Urbana)*
+
+<img src="src="https://github.com/user-attachments/assets/023499e9-2456-46b5-8bec-425615534e51" width="700" alt="Topología Zona B - Cogua/Zipaquirá"/>
+
+*Figura 2. Topología Zona B - Cogua/Zipaquirá (Zona Rural)*
+<img width="1422" height="402" alt="image" src="https://github.com/user-attachments/assets/023499e9-2456-46b5-8bec-425615534e51" />
+
 
 ## 2.2 Topologia general
 
