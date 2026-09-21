@@ -79,4 +79,8 @@ Las componentes de presion y humedad del BME280 no tienen equivalente en la libr
 
 Los sensores en simulacion son representativos. La validacion del componente de captura se realizo con hardware real en el Challenge #1; esta entrega valida el componente de conectividad.
 
-[IMAGEN 2.2: captura de un nodo con sus tres sensores conectados.]
+<img src="https://github.com/user-attachments/assets/3ca0f843-2657-4e8a-a3f2-8e39654e25c6" width="700" alt="Nodos conectados a los sensores Zona A"/>
+
+*Figura 5. Nodos conectados a los sensores Zona A*
+
+
