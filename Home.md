@@ -31,7 +31,6 @@ La validación se realizó en Cisco Packet Tracer 8.2.2.
 8. [Dificultades encontradas y soluciones](0.8-dificultades)
 9. [Conclusiones y trabajo futuro](0.9-conclusiones)
 10. [Referencias y declaración de uso de IA](1.0-referencias)
-11. [Acta de reunión y roles](1.1-acta)
 
 ## Entregables
 
