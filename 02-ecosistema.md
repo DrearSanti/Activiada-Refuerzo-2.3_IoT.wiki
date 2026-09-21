@@ -11,8 +11,6 @@
 | Plataforma IoT | PLAT-BROKER | Broker MQTT, distribucion de mensajes |
 | Usuario observador | DASH-01 | Suscriptor y tablero de consulta |
 
-[IMAGEN 2.1: diagrama del ecosistema IoT. Es la figura principal de la wiki. Puede ser la captura de la topologia de Packet Tracer con los tres recuadros de zona rotulados, o un diagrama redibujado.]
-
 <img src="https://github.com/user-attachments/assets/9117f3da-58f9-4570-8e5b-2c95eb37d5e9" width="700" alt="Topología Zona A — Cajicá/Chía"/>
 
 *Figura 1. Topología Zona A — Cajicá/Chía (Cuenca Urbana)*
@@ -21,29 +19,18 @@
 
 *Figura 2. Topología Zona B - Cogua/Zipaquirá (Zona Rural)*
 
+<img src="https://github.com/user-attachments/assets/d6b78255-f765-4496-aba9-cb14528306bf" width="700" alt="Topología Plataforma IoT"/>
+
+*Figura 3. Topología Plataforma IoT*
+
 
 ## 2.2 Topologia general
 
 El sistema se organiza en dos zonas geograficas independientes que convergen en una unica plataforma.
 
-```
-ZONA A - Cuenca urbana (Chia / Cajica)
-  ND-CHIA-01 --+
-               +-- (radio) -- AP-CAJICA --+
-  ND-CAJI-01 --+                          +-- SW-CAJICA -- R-CAJICA --+
-                                 GW-A ----+                           |
-                                                                      | Fibra
-ZONA B - Abastecimiento rural (Cogua / Zipaquira)                     |
-  ND-COGU-01 --+                                                      |
-               +-- (radio) -- AP-COGUA ---+                           |
-  ND-ZIPA-01 --+                          +-- SW-COGUA -- R-COGUA --+ |
-                                 GW-B ----+                         | |
-                                                            Celular | |
-PLATAFORMA IoT                                                      v v
-  PLAT-BROKER --+                                                  R-ISP
-                +-- SW-PLAT ----------------------------------------+
-  DASH-01 ------+
-```
+<img src="https://github.com/user-attachments/assets/34ada3d1-1d01-4a50-8777-1c888e2333fd" width="700" alt="Topología General"/>
+
+*Figura 4. Topología General*
 
 ## 2.3 Justificacion de la division en dos zonas
 
