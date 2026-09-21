@@ -67,8 +67,6 @@ Análisis: la ausencia simultánea de control de vencimiento por keepalive y de 
 
 *Figura 10. Mensajes del suscriptor, sin novedades*
 
-<img width="1743" height="878" alt="image" src="https://github.com/user-attachments/assets/592503a5-3188-4a3f-a7f9-e26cca4b1083" />
-
 ### 6.3.4 CP-04 - Suscriptor incorporado con posterioridad
 
 Procedimiento: desconexión del suscriptor, publicación de una alerta, reconexión y nueva suscripción.
