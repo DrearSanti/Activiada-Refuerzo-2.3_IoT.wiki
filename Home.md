@@ -17,7 +17,7 @@ La validación se realizó en Cisco Packet Tracer 8.2.2.
 | Curso | Internet de las Cosas |
 | Institución | Universidad de La Sabana |
 | Periodo | 2026-2 |
-| Autores | Santiago Escobar, Esteban Sequeda |
+| Integrantes del Grupo / Autores | Santiago Escobar, Esteban Sequeda |
 
 ## Contenido
 
