@@ -38,6 +38,7 @@ La validación se realizó en Cisco Packet Tracer 8.2.2.
 |---|---|
 | Video de sustentación | [ENLACE] |
 | Archivo de simulación | [SabanaAgua_v5_completo.pkt](https://github.com/DrearSanti/nombre-repo/blob/main/SabanaAgua_v5_completo.pkt) |
+| Archivo de simulación | [SabanaAgua_v5_completo.pkt](https://github.com/DrearSanti/nombre-repo/blob/main/SabanaAgua_v5_completo.pkt) |
 
 ## Resumen de la solución
 
