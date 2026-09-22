@@ -38,7 +38,7 @@ La validación se realizó en Cisco Packet Tracer 8.2.2.
 |---|---|
 | Video de sustentación | [ENLACE] |
 | Archivo de simulación | [SabanaAgua_v5_completo.pkt](https://github.com/DrearSanti/nombre-repo/blob/main/SabanaAgua_v5_completo.pkt) |
-| Archivo de simulación | [SabanaAgua_v5_completo.pkt](https://github.com/DrearSanti/nombre-repo/blob/main/SabanaAgua_v5_completo.pkt) |
+| Archivo de simulación | [SabanaAgua_v5_completo.pkt](https://github.com/DrearSanti/nombre-repo/blob/main/Copia de Actas_Reuniones_Proyecto_IoT_Formato_Academico.docx) |
 
 ## Resumen de la solución
 
