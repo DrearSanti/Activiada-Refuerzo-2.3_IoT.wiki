@@ -38,7 +38,7 @@ La validación se realizó en Cisco Packet Tracer 8.2.2.
 
 | Entregable | Ubicación |
 |---|---|
-| Video de sustentación | [ENLACE] |
+| Video de sustentación | https://youtu.be/xFnrnzlu-ZQ |
 | Archivo de simulación | [SabanaAgua_v5_completo.pkt](https://github.com/DrearSanti/Activiada-Refuerzo-2.3_IoT/blob/main/SabanaAgua_v5_completo.pkt) |
 | Actas de reuniones del proyecto | [Actas_Reuniones_Proyecto_IoT_Formato_Academico.docx](https://github.com/DrearSanti/Activiada-Refuerzo-2.3_IoT/blob/main/Actas_Reuniones_Proyecto_IoT_Formato_Academico.docx) |
 
